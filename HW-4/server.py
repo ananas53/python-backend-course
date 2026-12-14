@@ -20,7 +20,7 @@ def server_info() -> str:
 
 @app.route("/author")
 def author() -> Response:
-    return jsonify({"name": "Илья", "course": None, "age": None})
+    return jsonify({"name": "Илья", "course": 2, "age": 19})
 
 
 @app.route("/sum")
